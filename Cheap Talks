@@ -1,3 +1,6 @@
+# Данный код реализует прототип системы автоматического анализа климатических заявлений компаний на предмет выявления «дешёвых разговоров» (cheap talks).
+# То есть расплывчатых обещаний, не подкреплённых конкретными цифрами, сроками и обязательствами.
+
 import pandas as pd
 import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification, pipeline
